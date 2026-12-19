@@ -10,10 +10,11 @@
 
 Please be aware that **unofficial copycat domains** (such as `.com` or other third-party mirrors) are **not affiliated with, endorsed by, or operated by** the *FusionFall Reborn* development team.
 
+* **Not an Open-Source Project:** *FusionFall Reborn* is a **closed-source, proprietary live server project**. We do **not** distribute public source code, official forks, or community-hosted "open source" builds. Any website, repository, or download claiming to be an "open source FusionFall Reborn" release is **unauthorized and unofficial**.
 * **Our ONLY Official Website & Live Server:** [https://fusionfallreborn.net/](https://fusionfallreborn.net/)
 * **Official GitHub Profile:** [https://github.com/fusionfall-reborn](https://github.com/fusionfall-reborn)
 
-Do **not** enter your account credentials, download unknown installers, or trust claims from lookalike websites. The real *FusionFall Reborn* runs **directly in your web browser** with **no suspicious desktop executables required**.
+Do **not** enter your account credentials, download unknown installers or "open source" builds, or trust claims from lookalike websites. The real *FusionFall Reborn* runs **directly in your web browser** with **no suspicious desktop executables required**.
 
 ---
 
@@ -35,6 +36,7 @@ Do **not** enter your account credentials, download unknown installers, or trust
 
 ### Technical Overview
 * **Client Architecture:** HTML5, WebGL2, WebAssembly (Wasm)
+* **Distribution Model:** Closed-source live browser server (no public source code or third-party builds)
 * **Gameplay Mode:** Live online multiplayer MMORPG
 * **Supported Platforms:** Modern desktop web browsers (no third-party launcher required)
 
