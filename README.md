@@ -24,7 +24,7 @@ Verify the address bar reads **`https://fusionfallreborn.net/`** before playing 
 ---
 
 ## About FusionFall Reborn
-**FusionFall Reborn** brings the classic *Cartoon Network Universe: FusionFall* MMORPG experience to modern desktop web browsers. Engineered on **HTML5, WebGL2, and WebAssembly (Wasm)**, our live server removes legacy browser plugins and desktop installers so players can enter the world instantly.
+**FusionFall Reborn** brings the classic *FusionFall* MMORPG experience to modern desktop web browsers. Engineered on **HTML5, WebGL2, and WebAssembly (Wasm)**, our live server removes legacy browser plugins and desktop installers so players can enter the world instantly.
 
 ### Key Features
 * **100% Browser-Based (Zero Downloads):** No `.exe` files, no launchers, no manual patching—just open [fusionfallreborn.net](https://fusionfallreborn.net/) and play.
